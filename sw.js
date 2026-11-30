@@ -1,4 +1,4 @@
-const CACHE_NAME = 'caremaster-v0.9.23';
+const CACHE_NAME = 'caremaster-v0.9.24';
 
 self.addEventListener('install', e => {
   self.skipWaiting();
